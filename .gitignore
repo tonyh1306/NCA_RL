@@ -1,0 +1,10 @@
+data/
+runs/
+__pycache__/
+.pytest_cache/
+.venv/
+*.pt
+*.bin
+.DS_Store
+Project 1 Proposal*
+runlog.md
